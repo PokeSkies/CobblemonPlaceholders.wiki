@@ -1,4 +1,5 @@
 # Player Placeholders
+These placeholders must provide a player in context to use them!
 ## Party
 `[slot]` can be any number 1-6
 | MiniPlaceholders                              | PlaceholderAPI                                | Return Type       |
@@ -57,6 +58,7 @@
 
 
 # Server Placeholders
+These placeholders can be used without any context!
 ## Species Info
 `[species]` is the string name of the species (ex: `pikachu`)
 | MiniPlaceholders                                | PlaceholderAPI                                  | Return Type     |
