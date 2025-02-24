@@ -52,9 +52,17 @@ These placeholders must provide a player in context to use them!
 | <cobblemon_party_aspects:[slot]:[slot]>       | %cobblemon:party_aspects [slot]:[slot]%       | string            |
 | <cobblemon_party_aspects_has:[slot]:[aspect]> | %cobblemon:party_aspects_has [slot]:[aspect]% | boolean           |
 ## Dex
-| MiniPlaceholders                   | PlaceholderAPI                     | Return Type     |
-|------------------------------------|------------------------------------| --------------- |
-| <cobblemon_pokedex_total:(dex id)> | %cobblemon:pokedex_total (dex id)% | int             |
+`(dex id)` is an optional dex ID that can be provided (ex: `cobblemon:national`)
+| MiniPlaceholders                            | PlaceholderAPI                              | Return Type     |
+|---------------------------------------------|---------------------------------------------| --------------- |
+| <cobblemon_pokedex_amount_seen:(dex id)>    | %cobblemon:pokedex_amount_seen (dex id)%    | int             |
+| <cobblemon_pokedex_amount_caught:(dex id)>  | %cobblemon:pokedex_amount_caught (dex id)%  | int             |
+| <cobblemon_pokedex_percent_seen:(dex id)>   | %cobblemon:pokedex_percent_seen (dex id)%   | int             |
+| <cobblemon_pokedex_percent_caught:(dex id)> | %cobblemon:pokedex_percent_caught (dex id)% | int             |
+| <cobblemon_pokedex_species_seen:(dex id)>   | %cobblemon:pokedex_species_seen (dex id)%   | boolean         |
+| <cobblemon_pokedex_species_caught:(dex id)> | %cobblemon:pokedex_species_caught (dex id)% | boolean         |
+| <cobblemon_pokedex_shinies_seen:(dex id)>   | %cobblemon:pokedex_shinies_seen (dex id)%   | int             |
+| <cobblemon_pokedex_shinies_caught:(dex id)> | %cobblemon:pokedex_shinies_caught (dex id)% | int             |
 
 
 # Server Placeholders
@@ -80,16 +88,9 @@ These placeholders can be used without any context!
 | <cobblemon_species_basestats_spe:[species]>     | %cobblemon:species_basestats_spe [species]%     | string          |
 ## Dex
 `(dex id)` is an optional dex ID that can be provided (ex: `cobblemon:national`)
-| MiniPlaceholders                            | PlaceholderAPI                              | Return Type     |
-|---------------------------------------------|---------------------------------------------| --------------- |
-| <cobblemon_pokedex_amount_seen:(dex id)>    | %cobblemon:pokedex_amount_seen (dex id)%    | int             |
-| <cobblemon_pokedex_amount_caught:(dex id)>  | %cobblemon:pokedex_amount_caught (dex id)%  | int             |
-| <cobblemon_pokedex_percent_seen:(dex id)>   | %cobblemon:pokedex_percent_seen (dex id)%   | int             |
-| <cobblemon_pokedex_percent_caught:(dex id)> | %cobblemon:pokedex_percent_caught (dex id)% | int             |
-| <cobblemon_pokedex_species_seen:(dex id)>   | %cobblemon:pokedex_species_seen (dex id)%   | boolean         |
-| <cobblemon_pokedex_species_caught:(dex id)> | %cobblemon:pokedex_species_caught (dex id)% | boolean         |
-| <cobblemon_pokedex_shinies_seen:(dex id)>   | %cobblemon:pokedex_shinies_seen (dex id)%   | int             |
-| <cobblemon_pokedex_shinies_caught:(dex id)> | %cobblemon:pokedex_shinies_caught (dex id)% | int             |
+| MiniPlaceholders                   | PlaceholderAPI                     | Return Type     |
+|------------------------------------|------------------------------------| --------------- |
+| <cobblemon_pokedex_total:(dex id)> | %cobblemon:pokedex_total (dex id)% | int             |
 
 
 # Todo:
