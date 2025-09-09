@@ -68,6 +68,7 @@ These placeholders must provide a player in context to use them!
 | <cobblemon_pokedex_shinies_caught:(dex id)> | %cobblemon:pokedex_shinies_caught (dex id)% | int             |
 ## Misc
 - `[expression]` is a molang expression string that will be parsed.
+
 | MiniPlaceholders                            | PlaceholderAPI                              | Return Type     |
 |---------------------------------------------|---------------------------------------------| --------------- |
 | <cobblemon_molang_player:[expression]>      | %cobblemon:molang_player [expression]%      | string          |
@@ -102,6 +103,7 @@ These placeholders can be used without any context!
 | <cobblemon_pokedex_total:(dex id)> | %cobblemon:pokedex_total (dex id)% | int             |
 ## Misc
 - `[expression]` is a molang expression string that will be parsed.
+
 | MiniPlaceholders                            | PlaceholderAPI                              | Return Type     |
 |---------------------------------------------|---------------------------------------------| --------------- |
 | <cobblemon_molang_server:[expression]>      | %cobblemon:molang_server [expression]%      | string          |
