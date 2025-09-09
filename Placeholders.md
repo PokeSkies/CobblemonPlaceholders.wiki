@@ -51,6 +51,9 @@ These placeholders must provide a player in context to use them!
 | <cobblemon_party_aspects:[slot]>              | %cobblemon:party_aspects [slot]%              | list of strings   |
 | <cobblemon_party_aspects:[slot]:[slot]>       | %cobblemon:party_aspects [slot]:[slot]%       | string            |
 | <cobblemon_party_aspects_has:[slot]:[aspect]> | %cobblemon:party_aspects_has [slot]:[aspect]% | boolean           |
+| <cobblemon_party_aspects:[slot]:[slot]>       | %cobblemon:party_aspects [slot]:[slot]%       | string            |
+| <cobblemon_party_ot_uuid:[slot]>              | %cobblemon:party_ot_uuid [slot]%              | string            |
+| <cobblemon_party_ot_name:[slot]>              | %cobblemon:party_ot_name [slot]%              | string            |
 ## Dex
 `(dex id)` is an optional dex ID that can be provided (ex: `cobblemon:national`)
 | MiniPlaceholders                            | PlaceholderAPI                              | Return Type     |
@@ -63,6 +66,12 @@ These placeholders must provide a player in context to use them!
 | <cobblemon_pokedex_species_caught:(dex id)> | %cobblemon:pokedex_species_caught (dex id)% | boolean         |
 | <cobblemon_pokedex_shinies_seen:(dex id)>   | %cobblemon:pokedex_shinies_seen (dex id)%   | int             |
 | <cobblemon_pokedex_shinies_caught:(dex id)> | %cobblemon:pokedex_shinies_caught (dex id)% | int             |
+## Misc
+- `[expression]` is a molang expression string that will be parsed.
+| MiniPlaceholders                            | PlaceholderAPI                              | Return Type     |
+|---------------------------------------------|---------------------------------------------| --------------- |
+| <cobblemon_molang_player:[expression]>      | %cobblemon:molang_player [expression]%      | string          |
+| <cobblemon_pc_box_count>                    | %cobblemon:pc_box_count%                    | int             |
 
 
 # Server Placeholders
@@ -91,6 +100,11 @@ These placeholders can be used without any context!
 | MiniPlaceholders                   | PlaceholderAPI                     | Return Type     |
 |------------------------------------|------------------------------------| --------------- |
 | <cobblemon_pokedex_total:(dex id)> | %cobblemon:pokedex_total (dex id)% | int             |
+## Misc
+- `[expression]` is a molang expression string that will be parsed.
+| MiniPlaceholders                            | PlaceholderAPI                              | Return Type     |
+|---------------------------------------------|---------------------------------------------| --------------- |
+| <cobblemon_molang_server:[expression]>      | %cobblemon:molang_server [expression]%      | string          |
 
 
 # Todo:
